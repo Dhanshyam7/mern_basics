@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head{
+    color: burlywood;
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+}
+.point{
+    text-align: center;
+}
+.para1{
+    font-family: "Playfair Display", serif;
+}
+#Home{
+    font-family: "Bebas Neue", sans-serif;
+}
+.rono{
+    padding: 24px;
+    display: inline-block;
+    position:relative;
+    left: 100px;
+
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-around; */
+    gap: 10rem;
+    align-items: center;
+}
+#bruno{
+    margin-left: 60px;
+    width: 150px ;
+}
+.submit{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 20px;
+    margin-left: 50px;
+    border-radius: 60%;
+}
